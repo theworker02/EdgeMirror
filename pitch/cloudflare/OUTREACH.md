@@ -45,8 +45,7 @@ teams fail merge or refuse deploy on divergence / insufficient evidence — and
 returns REMOTE_NOT_CONFIGURED instead of fabricating MATCH when credentials are
 missing. No captive usage metrics claimed.
 
-Licensing: source-available proprietary; commercial/production use requires a
-paid commercial license (COMMERCIAL.md). Open to partnership discussion or
+Licensing: MIT. Open to partnership discussion or
 acquisition / IP diligence under negotiated terms.
 
 Please forward to corporate development or Workers platform / developer-

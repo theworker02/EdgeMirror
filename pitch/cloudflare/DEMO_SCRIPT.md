@@ -79,7 +79,7 @@ Optional one-liner: `verify --supercharge --scheduler double-trouble`.
 
 1. Diligence packet: [`ONE_PAGER.md`](./ONE_PAGER.md) link list  
 2. Contact: GitHub [@theworker02](https://github.com/theworker02) · reference `ACQUISITION.md`  
-3. License: source-available proprietary — commercial via [`COMMERCIAL.md`](../../COMMERCIAL.md)  
+3. License: MIT — optional agreements via [`COMMERCIAL.md`](../../COMMERCIAL.md)  
 4. **Do not** claim endorsement, MAU, or Hosted Cloud as shipped
 
 ## Fallback if network / auth fails

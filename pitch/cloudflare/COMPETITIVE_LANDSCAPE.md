@@ -28,7 +28,7 @@ That niche is **narrow and intentional**. EdgeMirror does not claim to be a gene
 - No “only solution” or monopoly language
 - No invented competitor revenue, headcount, or feature scores
 - No Cloudflare endorsement implied by adjacency to Wrangler
-- No OSS/Apache positioning — source-available proprietary
+- Software license: MIT
 - No Hosted Cloud as shipped competition against Cloudflare dashboards
 
 ## Buy-vs-build note

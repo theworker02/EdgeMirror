@@ -1,9 +1,9 @@
 # EdgeMirror — Acquisition brief
 
 **For:** Cloudflare corporate development / product partnerships  
-**Repository:** https://github.com/theworker02/EdgeMirror (public, source-available proprietary)  
+**Repository:** https://github.com/theworker02/EdgeMirror (public, MIT)  
 **Demo site:** https://theworker02.github.io/EdgeMirror/  
-**Status:** Independent source-available project — **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.** Commercial licenses available — see [`COMMERCIAL.md`](./COMMERCIAL.md).
+**Status:** Independent MIT-licensed project — **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.** Commercial licenses available — see [`COMMERCIAL.md`](./COMMERCIAL.md).
 
 ## One-sentence pitch
 
@@ -99,9 +99,9 @@ For acquisition or partnership conversations, open a private channel via the Git
 
 ## License / commercial IP
 
-EdgeMirror is **source-available proprietary** software (not Apache-2.0 / not OSI open source). Public source supports diligence and evaluation; production, redistribution, SaaS, and other commercial use require a paid commercial license ([`COMMERCIAL.md`](./COMMERCIAL.md)).
+The [MIT License](./LICENSE) permits production use, redistribution, hosting and other commercial use.
 
-Acquisition or partnership can include assignment or exclusive licensing of that commercial IP under negotiated terms — see [`LICENSE`](./LICENSE), [`NOTICE`](./NOTICE), and [`LICENSE_TRANSITION_NOTICE.md`](./LICENSE_TRANSITION_NOTICE.md). **If the project is acquired**, the copyright holder and/or the acquirer may take **legal action** against anyone still using **post-transition** EdgeMirror in production or commercially without authorization (without a commercial license under the proprietary terms). Historical Apache-2.0 grants for prior tagged/released copies are **not** claimed revoked.
+Acquisition or partnership can include assignment or exclusive licensing of that commercial IP under negotiated terms — see [`LICENSE`](./LICENSE), [`NOTICE`](./NOTICE), and [`LICENSE_TRANSITION_NOTICE.md`](./LICENSE_TRANSITION_NOTICE.md). Historical Apache-2.0 grants for prior tagged/released copies are **not** claimed revoked.
 
 ## Diligence data room
 
