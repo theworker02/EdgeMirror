@@ -3,10 +3,8 @@
 EdgeMirror
 Copyright 2026 theworker02
 
-Licensing: source-available proprietary evaluation terms — see LICENSE.
-Commercial use requires a separate paid license — see COMMERCIAL.md.
-License transition (Apache-2.0 history → proprietary) and enforcement
-posture: see LICENSE_TRANSITION_NOTICE.md.
+Licensing: MIT. See LICENSE.
+Historical transition: see LICENSE_TRANSITION_NOTICE.md.
 
 This product includes software developed independently of Cloudflare, Inc.
 
@@ -16,5 +14,4 @@ with, endorsed by, or sponsored by Cloudflare, Inc. References to Cloudflare
 products describe compatibility targets only.
 
 Third-party dependencies retain their own licenses (see package manifests
-and lockfiles). Those licenses are not altered by EdgeMirror's proprietary
-terms.
+and lockfiles). Those licenses are not altered by EdgeMirror's MIT License.

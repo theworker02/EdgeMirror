@@ -1,6 +1,6 @@
 # EdgeMirror — One-pager (Cloudflare diligence)
 
-**Independent · source-available proprietary · not affiliated with Cloudflare, Inc.**  
+**Independent · MIT-licensed · not affiliated with Cloudflare, Inc.**  
 **Freeze:** v1.4.0
 
 ## Pitch (30 seconds)

@@ -2,7 +2,7 @@
 
 **Audience:** Cloudflare corporate development, product partnerships, Workers platform leadership  
 **One page · board-room brief**  
-**Status:** Independent source-available product — **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.**  
+**Status:** Independent MIT-licensed product — **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.**  
 **Release freeze:** **v1.4.0**
 
 ---
@@ -44,7 +44,7 @@ Delay means the trust gap stays under-instrumented while Workers adoption grows.
 - Fabricated MAU, revenue, or captive usage metrics
 - Hosted multi-tenant EdgeMirror Cloud as a public product
 - Replacement of Wrangler as the deploy tool of record
-- Apache / OSI open-source claims — license is **source-available proprietary** ([`COMMERCIAL.md`](../../COMMERCIAL.md))
+- Apache licensing claims for the current MIT release ([`COMMERCIAL.md`](../../COMMERCIAL.md))
 
 ## Contact
 

@@ -29,9 +29,9 @@ npx edgemirror init --cloudflare-gate
 npx edgemirror deploy
 ```
 
-EdgeMirror is an independent **source-available** project (not open source) and is **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.** Evaluation use is permitted under [`LICENSE`](./LICENSE); production and commercial use require a paid license — see [`COMMERCIAL.md`](./COMMERCIAL.md).
+EdgeMirror is an independent **MIT-licensed** project and is **not affiliated with, endorsed by, or sponsored by Cloudflare, Inc.** The MIT License permits production and commercial use. For optional services, see [`COMMERCIAL.md`](./COMMERCIAL.md).
 
-![License](https://img.shields.io/badge/license-Proprietary%20(source--available)-0e1419?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-0e1419?style=flat-square)
 ![Node](https://img.shields.io/badge/node-%3E%3D20-1a7a6d?style=flat-square)
 ![Cloudflare Workers](https://img.shields.io/badge/target-Cloudflare%20Workers-F38020?style=flat-square&labelColor=0e1419)
 ![Parity](https://img.shields.io/badge/parity-evidence%20based-3dbaa8?style=flat-square&labelColor=0e1419)
@@ -408,19 +408,19 @@ Report vulnerabilities privately to [@theworker02](https://github.com/theworker0
 
 ## Commercial license & acquisition
 
-EdgeMirror is **source-available proprietary** software:
+EdgeMirror is **MIT-licensed** software:
 
 | Use | Terms |
 |-----|--------|
 | Evaluation / diligence / non-production trial | [`LICENSE`](./LICENSE) |
-| Production, redistribution, SaaS, commercial | Paid license — [`COMMERCIAL.md`](./COMMERCIAL.md) |
+| Production, redistribution, SaaS, commercial | MIT — [LICENSE](./LICENSE) |
 | Acquisition / partnership (Cloudflare diligence) | [`ACQUISITION.md`](./ACQUISITION.md) · [docs/ACQUISITION_READINESS.md](./docs/ACQUISITION_READINESS.md) |
 
 **Contact:** GitHub [@theworker02](https://github.com/theworker02)
 
 Demo acquisition page: https://theworker02.github.io/EdgeMirror/acquisition.html
 
-Historical Apache-2.0 vs current proprietary terms: [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md)
+Historical transition from Apache-2.0: [LICENSE_TRANSITION_NOTICE.md](./LICENSE_TRANSITION_NOTICE.md)
 
 ---
 
@@ -475,11 +475,11 @@ Honest statuses in [ROADMAP.md](./ROADMAP.md).
 
 ## Contributing
 
-See [CONTRIBUTING.md](./CONTRIBUTING.md). Evaluation and contribution under the source-available terms; production use still requires a commercial license where applicable.
+See [CONTRIBUTING.md](./CONTRIBUTING.md). The MIT License permits production use.
 
 ## License
 
-**Source-available proprietary** — evaluation under [LICENSE](./LICENSE); commercial / production use via [COMMERCIAL.md](./COMMERCIAL.md). See also [NOTICE](./NOTICE) and the [License Transition & Enforcement Notice](./LICENSE_TRANSITION_NOTICE.md) (historical Apache-2.0 vs current proprietary; enforcement by copyright holder and/or acquirer).
+**MIT** — commercial and production use are permitted under [LICENSE](./LICENSE). For optional agreements, see [COMMERCIAL.md](./COMMERCIAL.md). See also [NOTICE](./NOTICE) and the [License Transition & Enforcement Notice](./LICENSE_TRANSITION_NOTICE.md) (historical transition from Apache-2.0).
 
 Contact: [@theworker02](https://github.com/theworker02)
 

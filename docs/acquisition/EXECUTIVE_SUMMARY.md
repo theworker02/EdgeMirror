@@ -1,7 +1,7 @@
 # Executive Summary — EdgeMirror
 
 **Date:** 2026-09-21  
-**Current license:** EdgeMirror Source-Available Evaluation License (proprietary source-available)  
+**Current license:** [MIT](../../LICENSE)  
 **Prior license (historical distributions):** Apache License, Version 2.0 (Apache-2.0)  
 **Transition marker:** 6f2e998 (2026-09-20)
 
@@ -27,7 +27,7 @@ TypeScript / Node.js monorepo (npm workspaces) · Version metadata: **1.4.0**
 
 ## Licensing posture (factual)
 
-- Current tree: proprietary / source-available terms in root `LICENSE` (see exact text).
+- Current tree: MIT terms in root `LICENSE` (see exact text).
 - Historical distributions under **Apache License, Version 2.0 (Apache-2.0)** remain governed by those terms for copies received, where applicable.
 - See [`LICENSE_TRANSITION_ANALYSIS.md`](./LICENSE_TRANSITION_ANALYSIS.md) and root `LICENSE_TRANSITION_NOTICE.md`.
 
@@ -40,7 +40,7 @@ LICENSE copyright: theworker02. Historical Apache notice said 'EdgeMirror contri
 
 ## What a buyer can expect
 
-- Ability to evaluate and (after commercial license / acquisition) operate the project with documented handoff materials in this data room.
+- Ability to evaluate and operate the project with documented handoff materials in this data room.
 - Material third-party and historical-license limitations disclosed herein.
 - No fabricated users, revenue, benchmarks, or exclusivity claims in this data room.
 

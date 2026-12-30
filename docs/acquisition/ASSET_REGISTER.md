@@ -8,7 +8,7 @@ Classification legend: `OWNED` (asserted original work) · `THIRD_PARTY_PERMISSI
 |-------|----------------|-------|
 | Git repository | OWNED / REQUIRES_LEGAL_REVIEW | Hosted at https://github.com/theworker02/EdgeMirror; copyright chain see IP_AUDIT |
 | Original source / docs authored for this project | OWNED / REQUIRES_LEGAL_REVIEW | Subject to contributor/AI issues |
-| Root LICENSE / NOTICE | OWNED (text) | Current terms proprietary |
+| Root LICENSE / NOTICE | OWNED (text) | Current software terms: MIT |
 | Historical open-source grants already given | PUBLIC/THIRD-PARTY (grants) | Cannot be clawed back by LICENSE change alone |
 | Dependencies | See DEPENDENCY_AUDIT | npm: commander, js-yaml, picocolors, zod (MIT/ISC); stripe (MIT); wrangler/workerd (MIT OR Apache-2.0 / Apache-2.0). No … |
 | Third-party content | See THIRD_PARTY_NOTICES | Cloudflare Wrangler/workerd runtime (not vendored source). Brand assets claimed first-party. No fonts/submodules found.… |
